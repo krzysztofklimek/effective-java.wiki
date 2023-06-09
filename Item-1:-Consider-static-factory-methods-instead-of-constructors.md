@@ -1,4 +1,4 @@
-## Advantages of static factory method:
+### Advantages of static factory method:
 * unlike constructors, they have names
 * unlike constructors, they are not required to create a new object each time they’re invoked
 * unlike constructors, they can return an object of any subtype of their return type
