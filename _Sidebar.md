@@ -7,3 +7,4 @@
 * [Item 3: Enforce the singleton property with a private constructor or an enum type](https://github.com/krzysztofklimek/effective-java/wiki/Item-3:-Enforce-the-singleton-property-with-a-private-constructor-or-an-enum-type)
 * [Item 4: Enforce noninstantiability with a private constructor](https://github.com/krzysztofklimek/effective-java/wiki/Item-4:-Enforce-noninstantiability-with-a-private-constructor)
 * [Item 6: Avoid creating unnecessary objects](https://github.com/krzysztofklimek/effective-java/wiki/Item-6:-Avoid-creating-unnecessary-objects)
+* [Item 7: Eliminate obsolete object references](https://github.com/krzysztofklimek/effective-java/wiki/Item-7:-Eliminate-obsolete-object-references)
