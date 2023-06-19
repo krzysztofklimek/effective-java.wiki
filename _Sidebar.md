@@ -9,3 +9,6 @@
 * [Item 6: Avoid creating unnecessary objects](https://github.com/krzysztofklimek/effective-java/wiki/Item-6:-Avoid-creating-unnecessary-objects)
 * [Item 7: Eliminate obsolete object references](https://github.com/krzysztofklimek/effective-java/wiki/Item-7:-Eliminate-obsolete-object-references)
 * [Item 9: Prefer 'try with resources' to 'try finally'](https://github.com/krzysztofklimek/effective-java/wiki/Item-9:-Prefer-'try-with-resources'-to-'try-finally')
+
+**Methods Common to All Objects**
+* [Item 10: Obey the general contract when overriding equals](https://github.com/krzysztofklimek/effective-java/wiki/Item-10:-Obey-the-general-contract-when-overriding-equals)
