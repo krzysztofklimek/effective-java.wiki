@@ -8,3 +8,4 @@
 * [Item 4: Enforce noninstantiability with a private constructor](https://github.com/krzysztofklimek/effective-java/wiki/Item-4:-Enforce-noninstantiability-with-a-private-constructor)
 * [Item 6: Avoid creating unnecessary objects](https://github.com/krzysztofklimek/effective-java/wiki/Item-6:-Avoid-creating-unnecessary-objects)
 * [Item 7: Eliminate obsolete object references](https://github.com/krzysztofklimek/effective-java/wiki/Item-7:-Eliminate-obsolete-object-references)
+* [Item 9: Prefer try with resources to try finally](https://github.com/krzysztofklimek/effective-java/wiki/Item-9:-Prefer-try--with-resources-to-try---finally)
