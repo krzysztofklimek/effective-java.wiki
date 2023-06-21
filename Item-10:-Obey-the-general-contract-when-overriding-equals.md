@@ -10,3 +10,19 @@ When you override the equals method, you must adhere to its general contract. He
 * Transitive: For any non-null reference values x , y , z , if `x.equals(y)` returns true and `y.equals(z)` returns `true`, then `x.equals(z)` must return `true`.
 * Consistent: For any non-null reference values x and y , multiple invocations of `x.equals(y)` must consistently return true or consistently return false, provided no information used in equals comparisons is modified.
 * For any non-null reference value x, `x.equals(null)` must return `false`.
+
+Transitivity—The third requirement of the equals contract says that if one object is equal to a second and the second object is equal to a third, then the first object must be equal to the third. It turns out that this is a fundamental problem of equivalence relations in object-oriented languages. There is no way to extend an instantiable class and add a value component while preserving the equals contract, unless you’re willing to forgo the benefits of object-oriented abstraction.
+```
+// Broken - violates Liskov substitution principle (page 43)
+@Override public boolean equals(Object o) {
+    if (o == null || o.getClass() != getClass())
+        return false;
+    Point p = (Point) o;
+    return p.x == x && p.y == y;
+}
+```
+While there is no satisfactory way to extend an instantiable class and add a value component, there is a fine workaround: Follow the advice of Item 18,“Favor composition over inheritance.”
+
+There are some classes in the Java platform libraries that do extend an instantiable class and add a value component. For example, `java.sql.Timestamp` extends `java.util.Date` and adds a nanoseconds field. The equals implementation for Timestamp does violate symmetry and can cause erratic behavior if Timestamp and Date objects are used in the same collection or are otherwise intermixed.
+
+
