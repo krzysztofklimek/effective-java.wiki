@@ -13,3 +13,4 @@
 **Methods Common to All Objects**
 * [Item 10: Obey the general contract when overriding equals](https://github.com/krzysztofklimek/effective-java/wiki/Item-10:-Obey-the-general-contract-when-overriding-equals)
 * [Item 11: Always override hashCode when you override equals](https://github.com/krzysztofklimek/effective-java/wiki/Item-11:-Always-override-hashCode-when-you-override-equals)
+* [Item 12: Always override toString](https://github.com/krzysztofklimek/effective-java/wiki/Item-12:-Always-override-toString)
