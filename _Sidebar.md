@@ -2,7 +2,6 @@
 * [Home](https://github.com/krzysztofklimek/effective-java/wiki)
 
 **Creating and Destroying Objects**
-* [Item 1: Consider static factory methods instead of constructors](https://github.com/krzysztofklimek/effective-java/wiki/Item-1:-Consider-static-factory-methods-instead-of-constructors)
 * [Item 2: Consider a builder when faced with many constructor parameter](https://github.com/krzysztofklimek/effective-java/wiki/Item-2:-Consider-a-builder-when-faced-with-many-constructor-parameter)
 * [Item 3: Enforce the singleton property with a private constructor or an enum type](https://github.com/krzysztofklimek/effective-java/wiki/Item-3:-Enforce-the-singleton-property-with-a-private-constructor-or-an-enum-type)
 * [Item 4: Enforce noninstantiability with a private constructor](https://github.com/krzysztofklimek/effective-java/wiki/Item-4:-Enforce-noninstantiability-with-a-private-constructor)
@@ -13,4 +12,4 @@
 **Methods Common to All Objects**
 * [Item 10: Obey the general contract when overriding equals](https://github.com/krzysztofklimek/effective-java/wiki/Item-10:-Obey-the-general-contract-when-overriding-equals)
 * [Item 11: Always override hashCode when you override equals](https://github.com/krzysztofklimek/effective-java/wiki/Item-11:-Always-override-hashCode-when-you-override-equals)
-* [Item 12: Always override toString](https://github.com/krzysztofklimek/effective-java/wiki/Item-12:-Always-override-toString)
+* [Item 13: Override clone judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-13:-Override-clone-judiciously)
