@@ -49,5 +49,5 @@ In the previous example, `comparingInt` takes a lambda () that extracts the area
 
 In summary, whenever you implement a value class that has a sensible ordering, you should have the class implement the Comparable interface so that its instances can be easily sorted, searched, and used in comparison-based collections. When comparing field values in the implementations of the `compareTo` methods, avoid the use of the `<` and `>` operators. Instead, use the static compare methods in the boxed primitive classes or the comparator construction methods in the `Comparator` interface (Java 7, static compare methods were added to all of Java’s boxed primitive classes. Use of the relational operators < and > in compareTo methods is verbose and error-prone and no longer recommended).
 
-vomparable interface vs comparator interface
+comparable interface vs comparator interface
 https://stackoverflow.com/questions/420223/what-is-the-difference-between-compare-and-compareto
