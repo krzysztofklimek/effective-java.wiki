@@ -26,9 +26,25 @@ The final paragraph of the `compareTo` contract, which is a strong suggestion ra
 
 
 
+In Java 8, the Comparator interface was outfitted with a set of comparator
+construction methods, which enable fluent construction of comparators. These
+comparators can then be used to implement a compareTo method, as required by
+the Comparable interface. Many programmers prefer the conciseness of this
+approach, though it does come at a modest performance cost. When using this
+approach, consider using Java’s static import facility so you can refer to static
+comparator construction methods by their simple names for clarity and brevity.
+Here’s how the compareTo method for PhoneNumber looks using this approach:
+```
+// Comparable with comparator construction methods
+private static final Comparator<PhoneNumber> COMPARATOR = 
+        comparingInt((PhoneNumber pn) -> pn.areaCode)
+          .thenComparingInt(pn -> pn.prefix)
+          .thenComparingInt(pn -> pn.lineNum);
 
+public int compareTo(PhoneNumber pn) {
+    return COMPARATOR.compare(this, pn);
+}
+```
+In the previous example, `comparingInt` takes a lambda () that extracts the area code from a `PhoneNumber` and returns a `Comparator<PhoneNumber>` that orders phone numbers according to their area codes. Note that the lambda explicitly specifies the type of its input parameter `(PhoneNumber pn)`. It turns out that in this situation, Java’s type inference isn’t powerful enough to figure the type out for itself, so we’re forced to help it in order to make the program compile. If two phone numbers have the same area code, we need to further refine the comparison, and that’s exactly what the second comparator construction method, `thenComparingInt`, does. It is an instance method on Comparator that takes an int key extractor function, and returns a comparator that first applies the original comparator and then uses the extracted key to break ties. You can stack up as many calls to `thenComparingInt` as you like, resulting in a lexicographic ordering. Note that we did not have to specify the parameter type of the key extractor function passed to either of the calls to `thenComparingInt`: Java’s type inference was smart enough to figure this one out for itself.
 
-
-
-
-
+In summary, whenever you implement a value class that has a sensible ordering, you should have the class implement the Comparable interface so that its instances can be easily sorted, searched, and used in comparison-based collections. When comparing field values in the implementations of the `compareTo` methods, avoid the use of the `<` and `>` operators. Instead, use the static compare methods in the boxed primitive classes or the comparator construction methods in the `Comparator` interface (Java 7, static compare methods were added to all of Java’s boxed primitive classes. Use of the relational operators < and > in compareTo methods is verbose and error-prone and no longer recommended).
