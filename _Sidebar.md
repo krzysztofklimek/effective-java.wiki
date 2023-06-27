@@ -16,4 +16,4 @@
 * [Item 14: Consider implementing Comparable](https://github.com/krzysztofklimek/effective-java/wiki/Item-14:-Consider-implementing-Comparable)
 
 **Classes and Interfaces**
-* [Item 15: Minimize the accessibility of classes and members](https://github.com/krzysztofklimek/effective-java/wiki/Item-15:-Minimize-the-accessibility-of-classes-and-members)
+* [Item 17: Minimize mutability](https://github.com/krzysztofklimek/effective-java/wiki/Item-17:-Minimize-mutability)
