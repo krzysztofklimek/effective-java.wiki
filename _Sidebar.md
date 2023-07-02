@@ -18,3 +18,4 @@
 **Classes and Interfaces**
 * [Item 17: Minimize mutability](https://github.com/krzysztofklimek/effective-java/wiki/Item-17:-Minimize-mutability)
 * [Item 18: Favor composition over inheritance](https://github.com/krzysztofklimek/effective-java/wiki/Item-18:-Favor-composition-over-inheritance)
+* [Item 19: Design and document for inheritance or else prohibit it](https://github.com/krzysztofklimek/effective-java/wiki/Item-19:-Design-and-document-for-inheritance-or-else-prohibit-it)
