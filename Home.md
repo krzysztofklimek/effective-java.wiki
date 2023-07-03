@@ -22,4 +22,5 @@ An interface is generally the best way to define a type that permits multiple im
 * Item 8: Avoid finalizers and cleaners
 * Item 16: In public classes, use accessor methods, not public fields
 * Item 21: Design interfaces for posterity
+* Item 22: Use interfaces only to define types
 
