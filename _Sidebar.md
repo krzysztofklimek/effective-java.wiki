@@ -18,4 +18,4 @@
 **Classes and Interfaces**
 * [Item 17: Minimize mutability](https://github.com/krzysztofklimek/effective-java/wiki/Item-17:-Minimize-mutability)
 * [Item 18: Favor composition over inheritance](https://github.com/krzysztofklimek/effective-java/wiki/Item-18:-Favor-composition-over-inheritance)
-* [Item 21: Design interfaces for posterity](https://github.com/krzysztofklimek/effective-java/wiki/Item-21:-Design-interfaces-for-posterity)
+* [Item 23: Prefer class hierarchies to tagged classes](https://github.com/krzysztofklimek/effective-java/wiki/Item-23:-Prefer-class-hierarchies-to-tagged-classes)
