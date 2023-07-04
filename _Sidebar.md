@@ -19,3 +19,4 @@
 * [Item 17: Minimize mutability](https://github.com/krzysztofklimek/effective-java/wiki/Item-17:-Minimize-mutability)
 * [Item 18: Favor composition over inheritance](https://github.com/krzysztofklimek/effective-java/wiki/Item-18:-Favor-composition-over-inheritance)
 * [Item 24: Favor static member classes over nonstatic](https://github.com/krzysztofklimek/effective-java/wiki/Item-24:-Favor-static-member-classes-over-nonstatic)
+* [Item 25: Limit source files to a single top level class](https://github.com/krzysztofklimek/effective-java/wiki/Item-25:-Limit-source-files-to-a-single-top-level-class)
