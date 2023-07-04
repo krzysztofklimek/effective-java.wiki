@@ -24,4 +24,5 @@ An interface is generally the best way to define a type that permits multiple im
 * Item 21: Design interfaces for posterity
 * Item 22: Use interfaces only to define types
 * Item 23: Prefer class hierarchies to tagged classes
+* Item 25: Limit source files to a single top level class
 
