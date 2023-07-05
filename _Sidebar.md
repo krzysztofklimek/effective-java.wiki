@@ -22,3 +22,4 @@
 
 **Classes and Interfaces**
 * [Item 26: Don’t use raw types](https://github.com/krzysztofklimek/effective-java/wiki/Item-26:-Don%E2%80%99t-use-raw-types)
+* [Item 27: Eliminate unchecked warnings](https://github.com/krzysztofklimek/effective-java/wiki/Item-27:-Eliminate-unchecked-warnings)
