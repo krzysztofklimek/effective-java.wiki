@@ -23,14 +23,6 @@ if (o instanceof Set) {        // Raw type
     ...
 }
 ```
+Note that once you’ve determined that o is a Set , you must cast it to the wildcard type `Set<?>`, not the raw type `Set`. This is a checked cast, so it will not cause a compiler warning.
 
-Note that once you’ve determined that o is a Set , you must cast it to the wildcard
-type Set<?> , not the raw type Set . This is a checked cast, so it will not cause a
-compiler warning.
-
-As a quick review, Set<Object> is
-a parameterized type representing a set that can contain objects of any type,
-Set<?> is a wildcard type representing a set that can contain only objects of some
-unknown type, and Set is a raw type, which opts out of the generic type system.
-The first two are safe, and the last is not.
-
+As a quick review, `Set<Object>` is a parameterized type representing a set that can contain objects of any type, `Set<?>` is a wildcard type representing a set that can contain only objects of some unknown type, and Set is a raw type, which opts out of the generic type system. The first two are safe, and the last is not.
