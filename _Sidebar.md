@@ -20,7 +20,7 @@
 * [Item 18: Favor composition over inheritance](https://github.com/krzysztofklimek/effective-java/wiki/Item-18:-Favor-composition-over-inheritance)
 * [Item 24: Favor static member classes over nonstatic](https://github.com/krzysztofklimek/effective-java/wiki/Item-24:-Favor-static-member-classes-over-nonstatic)
 
-**Classes and Interfaces**
+**Generics**
 * [Item 26: Don’t use raw types](https://github.com/krzysztofklimek/effective-java/wiki/Item-26:-Don%E2%80%99t-use-raw-types)
 * [Item 27: Eliminate unchecked warnings](https://github.com/krzysztofklimek/effective-java/wiki/Item-27:-Eliminate-unchecked-warnings)
 * [Item 28: Prefer lists to arrays](https://github.com/krzysztofklimek/effective-java/wiki/Item-28:-Prefer-lists-to-arrays)
