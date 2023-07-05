@@ -9,5 +9,28 @@ As noted earlier, it is legal to use raw types (generic types without their type
 
 While you shouldn’t use raw types such as `List`, it is fine to use types that are parameterized to allow insertion of arbitrary objects, such as `List<Object>`. Just what is the difference between the raw type List and the parameterized type `List<Object>`? Loosely speaking, the former has opted out of the generic type system, while the latter has explicitly told the compiler that it is capable of holding objects of any type. While you can pass a `List<String>` to a parameter of type `List`, you can’t pass it to a parameter of type `List<Object>`. There are subtyping rules for generics, and `List<String>` is a subtype of the raw type `List`, but not of the parameterized type `List<Object>` (Item 28). As a consequence, you lose type safety if you use a raw type such as List , but not if you use a parameterized type such as `List<Object>`.
 
+**unbounded wildcard types**: if you want to use a generic type but you don’t know or care what the actual type parameter is, you can use a question mark instead. For example, the unbounded wildcard type for the generic type `Set<E>` is `Set<?>` (read “set of some type”). It is the most general parameterized `Set` type, capable of holding any set.
 
+What is the difference between the unbounded wildcard type `Set<?>` and the raw type `Set`? Does the question mark really buy you anything? Not to belabor the point, but the wildcard type is safe and the raw type isn’t. You can put any element into a collection with a raw type, easily corrupting the collection’s type invariant; you can’t put any element (other than `null`) into a `Collection<?>`.
+
+There are a few minor exceptions to the rule that you should not use raw types. You must use raw types in class literals. The specification does not permit the use of parameterized types (though it does permit array types and primitive types). In other words, `List.class`, `String[].class`, and `int.class` are all legal, but `List<String>.class` and `List<?>.class` are not.
+
+A second exception to the rule concerns the `instanceof` operator. Because generic type information is erased at runtime, it is illegal to use the `instanceof` operator on parameterized types other than unbounded wildcard types. The use of unbounded wildcard types in place of raw types does not affect the behavior of the `instanceof` operator in any way. In this case, the angle brackets and question marks are just noise. This is the preferred way to use the instanceof operator with generic types:
+```
+// Legitimate use of raw type - instanceof operator
+if (o instanceof Set) {        // Raw type
+    Set<?> s = (Set<?>) o;     // Wildcard type
+    ...
+}
+```
+
+Note that once you’ve determined that o is a Set , you must cast it to the wildcard
+type Set<?> , not the raw type Set . This is a checked cast, so it will not cause a
+compiler warning.
+
+As a quick review, Set<Object> is
+a parameterized type representing a set that can contain objects of any type,
+Set<?> is a wildcard type representing a set that can contain only objects of some
+unknown type, and Set is a raw type, which opts out of the generic type system.
+The first two are safe, and the last is not.
 
