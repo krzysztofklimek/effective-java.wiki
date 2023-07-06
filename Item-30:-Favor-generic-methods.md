@@ -33,3 +33,12 @@ public static void main(String[] args) {
         System.out.println(sameNumber.apply(n));
 }
 ```
+It is permissible, though relatively rare, for a type parameter to be bounded by some expression involving that type parameter itself. This is what’s known as a recursive type bound. A common use of recursive type bounds is in connection with the `Comparable` interface, which defines a type’s natural ordering (Item 14). This interface is shown here:
+```
+public interface Comparable<T> {
+    int compareTo(T o);
+}
+```
+The type parameter T defines the type to which elements of the type implementing `Comparable<T>` can be compared. In practice, nearly all types can be compared only to elements of their own type. So, for example, `String` implements `Comparable<String>`, `Integer` implements `Comparable<Integer>`, and so on.
+
+In summary, generic methods, like generic types, are safer and easier to use than methods requiring their clients to put explicit casts on input parameters and return values. Like types, you should make sure that your methods can be used without casts, which often means making them generic. And like types, you should generify existing methods whose use requires casts. This makes life easier for new users without breaking existing clients (Item 26).
