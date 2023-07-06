@@ -25,3 +25,4 @@
 * [Item 27: Eliminate unchecked warnings](https://github.com/krzysztofklimek/effective-java/wiki/Item-27:-Eliminate-unchecked-warnings)
 * [Item 28: Prefer lists to arrays](https://github.com/krzysztofklimek/effective-java/wiki/Item-28:-Prefer-lists-to-arrays)
 * [Item 30: Favor generic methods](https://github.com/krzysztofklimek/effective-java/wiki/Item-30:-Favor-generic-methods)
+* [Item 31: Use bounded wildcards to increase API flexibility](https://github.com/krzysztofklimek/effective-java/wiki/Item-31:-Use-bounded-wildcards-to-increase-API-flexibility)
