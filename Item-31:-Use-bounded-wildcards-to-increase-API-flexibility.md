@@ -8,30 +8,19 @@ public void pushAll(Iterable<E> src) {
         push(e);
 }
 ```
-This method compiles cleanly, but it isn’t entirely satisfactory. If the element type
-of the Iterable src exactly matches that of the stack, it works fine. But suppose
-you have a Stack<Number> and you invoke push(intVal) , where intVal is of
-type Integer . This works because Integer is a subtype of Number . So logically, it
-seems that this should work, too:
+This method compiles cleanly, but it isn’t entirely satisfactory. If the element type of the `Iterable src` exactly matches that of the stack, it works fine. But suppose you have a `Stack<Number>` and you invoke `push(intVal)`, where `intVal` is of type `Integer`. This works because `Integer` is a subtype of `Number`. So logically, it seems that this should work, too:
 ```
 Stack<Number> numberStack = new Stack<>();
 Iterable<Integer> integers = ... ;
 numberStack.pushAll(integers);
 ```
-If you try it, however, you’ll get this error message because parameterized types
-are invariant:
+If you try it, however, you’ll get this error message because parameterized types are invariant:
 ```
 StackTest.java:7: error: incompatible types: Iterable<Integer>
 cannot be converted to Iterable<Number>
 numberStack.pushAll(integers);
 ```
-Luckily, there’s a way out. The language provides a special kind of parameter-
-ized type call a bounded wildcard type to deal with situations like this. The type of
-the input parameter to pushAll should not be “ Iterable of E ” but “ Iterable of
-some subtype of E ,” and there is a wildcard type that means precisely that: Iter-
-able<? extends E> . (The use of the keyword extends is slightly misleading:
-recall from Item 29 that subtype is defined so that every type is a subtype of itself,
-even though it does not extend itself.) Let’s modify pushAll to use this type:
+Luckily, there’s a way out. The language provides a special kind of parameterized type call a bounded wildcard type to deal with situations like this. The type of the input parameter to `pushAll` should not be “ Iterable of E ” but “ Iterable of some subtype of E ,” and there is a wildcard type that means precisely that: `Iterable<? extends E>`. (The use of the keyword extends is slightly misleading: recall from Item 29 that subtype is defined so that every type is a subtype of itself, even though it does not extend itself.) Let’s modify `pushAll` to use this type:
 ```
 // Wildcard type for a parameter that serves as an E producer
 public void pushAll(Iterable<? extends E> src) {
@@ -39,12 +28,7 @@ public void pushAll(Iterable<? extends E> src) {
         push(e);
 }
 ```
-With this change, not only does Stack compile cleanly, but so does the client code
-that wouldn’t compile with the original pushAll declaration. Because Stack and
-its client compile cleanly, you know that everything is typesafe.
-Now suppose you want to write a popAll method to go with pushAll . The
-popAll method pops each element off the stack and adds the elements to the given
-collection. Here’s how a first attempt at writing the popAll method might look:
+With this change, not only does Stack compile cleanly, but so does the client code that wouldn’t compile with the original `pushAll` declaration. Because Stack and its client compile cleanly, you know that everything is typesafe. Now suppose you want to write a `popAll` method to go with `pushAll`. The `popAll` method pops each element off the stack and adds the elements to the given collection. Here’s how a first attempt at writing the `popAll` method might look:
 ```
 // popAll method without wildcard type - deficient!
 public void popAll(Collection<E> dst) {
