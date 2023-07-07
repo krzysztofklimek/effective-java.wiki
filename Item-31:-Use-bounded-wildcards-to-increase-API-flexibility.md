@@ -84,5 +84,11 @@ need an exact type match, which is what you get without any wildcards.
 Here is a mnemonic to help you remember which wildcard type to use:
 `PECS stands for producer- extends , consumer- super`.
 
-
+In other words, if a parameterized type represents a T producer, use <? extends T> ;
+if it represents a T consumer, use <? super T> . In our Stack example, pushAll ’s
+src parameter produces E instances for use by the Stack , so the appropriate type
+for src is Iterable<? extends E> ; popAll ’s dst parameter consumes E instances
+from the Stack , so the appropriate type for dst is Collection<? super E> . The
+PECS mnemonic captures the fundamental principle that guides the use of wild-
+card types.
 
