@@ -36,43 +36,22 @@ public void popAll(Collection<E> dst) {
         dst.add(pop());
 }
 ```
-Again, this compiles cleanly and works fine if the element type of the destination
-collection exactly matches that of the stack. But again, it isn’t entirely satisfactory.
-Suppose you have a Stack<Number> and variable of type Object . If you pop an
-element from the stack and store it in the variable, it compiles and runs without
-error. So shouldn’t you be able to do this, too?
+Again, this compiles cleanly and works fine if the element type of the destination collection exactly matches that of the stack. But again, it isn’t entirely satisfactory. Suppose you have a `Stack<Number>` and variable of type `Object`. If you pop an element from the stack and store it in the variable, it compiles and runs without error. So shouldn’t you be able to do this, too?
 ````
 Stack<Number> numberStack = new Stack<Number>();
 Collection<Object> objects = ... ;
 numberStack.popAll(objects);
 ````
-If you try to compile this client code against the version of popAll shown earlier,
-you’ll get an error very similar to the one that we got with our first version of
-pushAll : Collection<Object> is not a subtype of Collection<Number> . Once
-again, wildcard types provide a way out. The type of the input parameter to `popAll` should not be “collection of E ” but “collection of some supertype of E ”
-(where supertype is defined such that E is a supertype of itself [JLS, 4.10]). Again,
-there is a wildcard type that means precisely that: Collection<? super E> . Let’s
-modify popAll to use it:
+If you try to compile this client code against the version of `popAll` shown earlier, you’ll get an error very similar to the one that we got with our first version of `pushAll` : `Collection<Object>` is not a subtype of `Collection<Number>`. Once again, wildcard types provide a way out. The type of the input parameter to `popAll` should not be “collection of E ” but “collection of some supertype of E ”
+(where supertype is defined such that E is a supertype of itself). Again, there is a wildcard type that means precisely that: `Collection<? super E>`. Let’s modify `popAll` to use it:
 ```
 // Wildcard type for parameter that serves as an E consumer
 public void popAll(Collection<? super E> dst) {
-while (!isEmpty())
-dst.add(pop());
+    while (!isEmpty())
+        dst.add(pop());
 }
 ```
-With this change, both Stack and the client code compile cleanly.
-The lesson is clear. For maximum flexibility, use wildcard types on input
-parameters that represent producers or consumers. If an input parameter is
-both a producer and a consumer, then wildcard types will do you no good: you
-need an exact type match, which is what you get without any wildcards.
-Here is a mnemonic to help you remember which wildcard type to use:
-`PECS stands for producer- extends , consumer- super`.
+With this change, both Stack and the client code compile cleanly. The lesson is clear. For maximum flexibility, use wildcard types on input parameters that represent producers or consumers. If an input parameter is both a producer and a consumer, then wildcard types will do you no good: you need an exact type match, which is what you get without any wildcards. Here is a mnemonic to help you remember which wildcard type to use: `PECS stands for producer- extends , consumer- super`.
 
-In other words, if a parameterized type represents a T producer, use <? extends T> ;
-if it represents a T consumer, use <? super T> . In our Stack example, pushAll ’s
-src parameter produces E instances for use by the Stack , so the appropriate type
-for src is Iterable<? extends E> ; popAll ’s dst parameter consumes E instances
-from the Stack , so the appropriate type for dst is Collection<? super E> . The
-PECS mnemonic captures the fundamental principle that guides the use of wild-
-card types.
+In other words, if a parameterized type represents a `T` producer, use `<? extends T>`; if it represents a `T` consumer, use `<? super T>` . In our Stack example, `pushAll`’s src parameter produces `E` instances for use by the `Stack`, so the appropriate type for src is `Iterable<? extends E>`; `popAll`’s dst parameter consumes `E` instances from the `Stack`, so the appropriate type for dst is `Collection<? super E>`. The PECS mnemonic captures the fundamental principle that guides the use of wildcard types.
 
