@@ -27,4 +27,6 @@
 * [Item 30: Favor generic methods](https://github.com/krzysztofklimek/effective-java/wiki/Item-30:-Favor-generic-methods)
 * [Item 31: Use bounded wildcards to increase API flexibility](https://github.com/krzysztofklimek/effective-java/wiki/Item-31:-Use-bounded-wildcards-to-increase-API-flexibility)
 * [Item 32: Combine generics and varargs judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-32:-Combine-generics-and-varargs-judiciously)
-* [Item 33: Consider typesafe heterogeneous containers](https://github.com/krzysztofklimek/effective-java/wiki/Item-33:-Consider-typesafe-heterogeneous-containers)
+
+**Enums and Annotations**
+* [Item 34: Use enums instead of int constants](https://github.com/krzysztofklimek/effective-java/wiki/Item-34:-Use-enums-instead-of-int-constants)
