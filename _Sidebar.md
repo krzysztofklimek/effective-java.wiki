@@ -30,3 +30,4 @@
 
 **Enums and Annotations**
 * [Item 34: Use enums instead of int constants](https://github.com/krzysztofklimek/effective-java/wiki/Item-34:-Use-enums-instead-of-int-constants)
+* [Item 35: Use instance fields instead of ordinals](https://github.com/krzysztofklimek/effective-java/wiki/Item-35:-Use-instance-fields-instead-of-ordinals)
