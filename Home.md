@@ -32,4 +32,5 @@ In summary, the normal use of generics, exemplified by the collections APIs, res
 * Item 23: Prefer class hierarchies to tagged classes
 * Item 25: Limit source files to a single top level class
 * Item 29: Favor generic types
+* Item 35: Use instance fields instead of ordinals
 
