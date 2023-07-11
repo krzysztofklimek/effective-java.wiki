@@ -30,4 +30,4 @@
 
 **Enums and Annotations**
 * [Item 34: Use enums instead of int constants](https://github.com/krzysztofklimek/effective-java/wiki/Item-34:-Use-enums-instead-of-int-constants)
-* [Item 36: Use EnumSet instead of bit fields](https://github.com/krzysztofklimek/effective-java/wiki/Item-36:-Use-EnumSet-instead-of-bit-fields)
+* [Item 37: Use EnumMap instead of ordinal indexing](https://github.com/krzysztofklimek/effective-java/wiki/Item-37:-Use-EnumMap-instead-of-ordinal-indexing)
