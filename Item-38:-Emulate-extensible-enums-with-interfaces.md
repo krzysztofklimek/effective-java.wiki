@@ -40,72 +40,56 @@ type that implements the Operation interface:
 ```
 // Emulated extension enum
 public enum ExtendedOperation implements Operation {
-EXP("^") {
-public double apply(double x, double y) {
-return Math.pow(x, y);
-}
-},
-REMAINDER("%") {
-public double apply(double x, double y) {
-return x % y;
-}
-};
-private final String symbol;
-ExtendedOperation(String symbol) {
-this.symbol = symbol;
-}
-@Override public String toString() {
-return symbol;
-}
+    EXP("^") {
+        public double apply(double x, double y) {
+            return Math.pow(x, y);
+        }
+    },
+    REMAINDER("%") {
+        public double apply(double x, double y) {
+            return x % y;
+        }
+    };
+
+    private final String symbol;
+
+    ExtendedOperation(String symbol) {
+        this.symbol = symbol;
+    }
+
+    @Override public String toString() {
+        return symbol;
+    }
 }
 ```
+You can now use your new operations anywhere you could use the basic operations, provided that APIs are written to take the interface type (`Operation`), not the implementation (`BasicOperation`).
 
-You can now use your new operations anywhere you could use the basic oper-
-ations, provided that APIs are written to take the interface type ( Operation ), not
-the implementation ( BasicOperation ).
-
-Not only is it possible to pass a single instance of an “extension enum” any-
-where a “base enum” is expected, but it is possible to pass in an entire extension
-enum type and use its elements in addition to or instead of those of the base type.
-For example, here is a version of the test program on page 163 that exercises all of
-the extended operations defined previously:
+Not only is it possible to pass a single instance of an “extension enum” anywhere a “base enum” is expected, but it is possible to pass in an entire extension enum type and use its elements in addition to or instead of those of the base type. For example, here is a version of the test program on page 163 that exercises all of the extended operations defined previously:
 ```
 public static void main(String[] args) {
-double x = Double.parseDouble(args[0]);
-double y = Double.parseDouble(args[1]);
-test(ExtendedOperation.class, x, y);
+    double x = Double.parseDouble(args[0]);
+    double y = Double.parseDouble(args[1]);
+    test(ExtendedOperation.class, x, y);
 }
-private static <T extends Enum<T> & Operation> void test(
-Class<T> opEnumType, double x, double y) {
-for (Operation op : opEnumType.getEnumConstants())
-System.out.printf("%f %s %f = %f%n",
-x, op, y, op.apply(x, y));
+
+private static <T extends Enum<T> & Operation> void test(Class<T> opEnumType, double x, double y) {
+    for (Operation op : opEnumType.getEnumConstants())
+        System.out.printf("%f %s %f = %f%n", x, op, y, op.apply(x, y));
 }
 ```
-Note
-that
-the
-class literal for the extended operation type
-( ExtendedOperation.class ) is passed from main to test to describe the set of
-extended operations. The class literal serves as a bounded type token (Item 33).
-The admittedly complex declaration for the opEnumType parameter ( <T extends
-Enum<T> & Operation> Class<T> ) ensures that the Class object represents both
-an enum and a subtype of Operation , which is exactly what is required to iterate
-over the elements and perform the operation associated with each one.
+Note that the class literal for the extended operation type (`ExtendedOperation.class`) is passed from main to test to describe the set of extended operations. The class literal serves as a bounded type token (Item 33). The admittedly complex declaration for the `opEnumType` parameter (`<T extends Enum<T> & Operation> Class<T>`) ensures that the Class object represents both an enum and a subtype of Operation , which is exactly what is required to iterate over the elements and perform the operation associated with each one.
 
-A second alternative is to pass a Collection<? extends Operation> , which
-is a bounded wildcard type (Item 31), instead of passing a class object:
+A second alternative is to pass a `Collection<? extends Operation>`, which is a bounded wildcard type (Item 31), instead of passing a class object:
 ```
 public static void main(String[] args) {
-double x = Double.parseDouble(args[0]);
-double y = Double.parseDouble(args[1]);
-test(Arrays.asList(ExtendedOperation.values()), x, y);
+    double x = Double.parseDouble(args[0]);
+    double y = Double.parseDouble(args[1]);
+    test(Arrays.asList(ExtendedOperation.values()), x, y);
 }
-private static void test(Collection<? extends Operation> opSet,
-double x, double y) {
-for (Operation op : opSet)
-System.out.printf("%f %s %f = %f%n",
-x, op, y, op.apply(x, y));
+
+private static void test(Collection<? extends Operation> opSet, double x, double y) {
+    for (Operation op : opSet)
+        System.out.printf("%f %s %f = %f%n", x, op, y, op.apply(x, y));
 }
 ```
 The resulting code is a bit less complex, and the test method is a bit more flexi-
