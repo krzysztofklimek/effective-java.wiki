@@ -31,3 +31,4 @@
 **Enums and Annotations**
 * [Item 34: Use enums instead of int constants](https://github.com/krzysztofklimek/effective-java/wiki/Item-34:-Use-enums-instead-of-int-constants)
 * [Item 38: Emulate extensible enums with interfaces](https://github.com/krzysztofklimek/effective-java/wiki/Item-38:-Emulate-extensible-enums-with-interfaces)
+* [Item 39: Prefer annotations to naming patterns](https://github.com/krzysztofklimek/effective-java/wiki/Item-39:-Prefer-annotations-to-naming-patterns)
