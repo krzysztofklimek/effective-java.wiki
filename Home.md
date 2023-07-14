@@ -37,3 +37,4 @@ Occasionally you may see code that uses the ordinal method (The order of an inst
 * Item 29: Favor generic types
 * Item 35: Use instance fields instead of ordinals
 * Item 36: Use EnumSet instead of bit fields
+* Item 39: Prefer annotations to naming patterns
