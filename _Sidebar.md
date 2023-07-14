@@ -32,3 +32,4 @@
 * [Item 34: Use enums instead of int constants](https://github.com/krzysztofklimek/effective-java/wiki/Item-34:-Use-enums-instead-of-int-constants)
 * [Item 38: Emulate extensible enums with interfaces](https://github.com/krzysztofklimek/effective-java/wiki/Item-38:-Emulate-extensible-enums-with-interfaces)
 * [Item 40: Consistently use the Override annotation](https://github.com/krzysztofklimek/effective-java/wiki/Item-40:-Consistently-use-the-Override-annotation)
+* [Item 41: Use marker interfaces to define types](https://github.com/krzysztofklimek/effective-java/wiki/Item-41:-Use-marker-interfaces-to-define-types)
