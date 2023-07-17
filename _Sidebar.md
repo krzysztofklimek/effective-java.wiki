@@ -37,3 +37,4 @@
 **Lambdas and Streams**
 * [Item 42: Prefer lambdas to anonymous classes](https://github.com/krzysztofklimek/effective-java/wiki/Item-42:-Prefer-lambdas-to-anonymous-classes)
 * [Item 44: Favor the use of standard functional interfaces](https://github.com/krzysztofklimek/effective-java/wiki/Item-44:-Favor-the-use-of-standard-functional-interfaces)
+* [Item 45: Use streams judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-45:-Use-streams-judiciously)
