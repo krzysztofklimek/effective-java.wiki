@@ -1,1 +1,1 @@
-![he six basic functional interfaces are summarized below:](https://github.com/krzysztofklimek/effective-java/blob/master/src/main/resources/images/i44.png)
+!(https://github.com/krzysztofklimek/effective-java/blob/master/src/main/resources/images/i44.png)
