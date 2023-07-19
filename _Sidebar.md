@@ -39,3 +39,4 @@
 * [Item 44: Favor the use of standard functional interfaces](https://github.com/krzysztofklimek/effective-java/wiki/Item-44:-Favor-the-use-of-standard-functional-interfaces)
 * [Item 45: Use streams judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-45:-Use-streams-judiciously)
 * [Item 46: Prefer side‐effect‐free functions in streams](https://github.com/krzysztofklimek/effective-java/wiki/Item-46:-Prefer-side%E2%80%90effect%E2%80%90free-functions-in-streams)
+* [Item 47: Prefer Collection to Stream as a return type](https://github.com/krzysztofklimek/effective-java/wiki/Item-47:-Prefer-Collection-to-Stream-as-a-return-type)
