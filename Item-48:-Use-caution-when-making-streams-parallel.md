@@ -42,3 +42,18 @@ you want decent parallel performance, you must override the spliterator
 method and test the parallel performance of the resulting streams extensively.
 Writing high-quality spliterators is difficult and beyond the scope of this book.
 
+Not only can parallelizing a stream lead to poor performance, including
+liveness failures; it can lead to incorrect results and unpredictable behavior
+(safety failures). Safety failures may result from parallelizing a pipeline that uses
+mappers, filters, and other programmer-supplied function objects that fail to adhere
+to their specifications. The Stream specification places stringent requirements on
+these function objects. For example, the accumulator and combiner functions
+passed to Stream ’s reduce operation must be associative, non-interfering, and
+stateless. If you violate these requirements (some of which are discussed in Item 46)
+but run your pipeline sequentially, it will likely yield correct results; if you paral-
+lelize it, it will likely fail, perhaps catastrophically.
+
+To preserve the order displayed by the sequential version,
+you’d have to replace the forEach terminal operation with forEachOrdered , which
+is guaranteed to traverse parallel streams in encounter order.
+
