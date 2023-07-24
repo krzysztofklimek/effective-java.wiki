@@ -41,3 +41,4 @@ The primary advantage of lambdas over anonymous classes is that they are more su
 * Item 35: Use instance fields instead of ordinals
 * Item 36: Use EnumSet instead of bit fields
 * Item 39: Prefer annotations to naming patterns
+* Item 54: Return empty collections or arrays, not nulls
