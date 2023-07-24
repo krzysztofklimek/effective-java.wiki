@@ -47,3 +47,4 @@
 * [Item 50: Make defensive copies when needed](https://github.com/krzysztofklimek/effective-java/wiki/Item-50:-Make-defensive-copies-when-needed)
 * [Item 51: Design method signatures carefully](https://github.com/krzysztofklimek/effective-java/wiki/Item-51:-Design-method-signatures-carefully)
 * [Item 52: Use overloading judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-52:-Use-overloading-judiciously)
+* [Item 53: Use varargs judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-53:-Use-varargs-judiciously)
