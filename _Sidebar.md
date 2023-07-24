@@ -45,3 +45,4 @@
 **Methods**
 * [Item 49: Check parameters for validity](https://github.com/krzysztofklimek/effective-java/wiki/Item-49:-Check-parameters-for-validity)
 * [Item 50: Make defensive copies when needed](https://github.com/krzysztofklimek/effective-java/wiki/Item-50:-Make-defensive-copies-when-needed)
+* [Item 51: Design method signatures carefully](https://github.com/krzysztofklimek/effective-java/wiki/Item-51:-Design-method-signatures-carefully)
