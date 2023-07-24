@@ -48,3 +48,4 @@
 * [Item 51: Design method signatures carefully](https://github.com/krzysztofklimek/effective-java/wiki/Item-51:-Design-method-signatures-carefully)
 * [Item 52: Use overloading judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-52:-Use-overloading-judiciously)
 * [Item 53: Use varargs judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-53:-Use-varargs-judiciously)
+* [Item 54: Return empty collections or arrays, not nulls](https://github.com/krzysztofklimek/effective-java/wiki/Item-54:-Return-empty-collections-or-arrays,-not-nulls)
