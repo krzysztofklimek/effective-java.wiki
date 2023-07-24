@@ -1,16 +1,7 @@
-This item is a grab bag of API design hints that don’t quite deserve items of their
-own. Taken together, they’ll help make your API easier to learn and use and less
-prone to errors.
+This item is a grab bag of API design hints that don’t quite deserve items of their own. Taken together, they’ll help make your API easier to learn and use and less prone to errors.
 
-Choose method names carefully. Names should always obey the standard
-naming conventions (Item 68). Your primary goal should be to choose names that
-are understandable and consistent with other names in the same package. Your
-secondary goal should be to choose names consistent with the broader consensus,
-where it exists. Avoid long method names. When in doubt, look to the Java library
-APIs for guidance. While there are plenty of inconsistencies—inevitable, given
-the size and scope of these libraries—there is also a fair amount of consensus.
-
-Don’t go overboard in providing convenience methods. Every method
+* Choose method names carefully. Names should always obey the standard naming conventions (Item 68). Your primary goal should be to choose names that are understandable and consistent with other names in the same package. Your secondary goal should be to choose names consistent with the broader consensus, where it exists. Avoid long method names. When in doubt, look to the Java library APIs for guidance. While there are plenty of inconsistencies—inevitable, given the size and scope of these libraries—there is also a fair amount of consensus.
+* Don’t go overboard in providing convenience methods. Every method
 should “pull its weight.” Too many methods make a class difficult to learn, use,
 document, test, and maintain. This is doubly true for interfaces, where too many
 methods complicate life for implementors as well as users. For each action
