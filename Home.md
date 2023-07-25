@@ -45,3 +45,4 @@ The primary advantage of lambdas over anonymous classes is that they are more su
 * Item 56: Write doc comments for all exposed API elements
 * Item 57: Minimize the scope of local variables
 * Item 58: Prefer for‐each loops to traditional for loops
+* Item 59: Know and use the libraries
