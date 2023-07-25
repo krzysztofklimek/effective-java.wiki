@@ -43,3 +43,4 @@ The primary advantage of lambdas over anonymous classes is that they are more su
 * Item 39: Prefer annotations to naming patterns
 * Item 54: Return empty collections or arrays, not nulls
 * Item 56: Write doc comments for all exposed API elements
+* Item 57: Minimize the scope of local variables
