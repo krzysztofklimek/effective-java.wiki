@@ -51,4 +51,4 @@
 * [Item 55: Return optionals judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-55:-Return-optionals-judiciously)
 
 **General Programming**
-* [Item 58: Prefer for-each loops to traditional for loops](https://github.com/krzysztofklimek/effective-java/wiki/Item-58:-Prefer-for%E2%80%90each-loops-to-traditional-for-loops)
+* [Item 59: Know and use the libraries](https://github.com/krzysztofklimek/effective-java/wiki/Item-59:-Know-and-use-the-libraries)
