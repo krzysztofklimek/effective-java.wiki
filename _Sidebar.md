@@ -49,4 +49,6 @@
 * [Item 52: Use overloading judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-52:-Use-overloading-judiciously)
 * [Item 53: Use varargs judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-53:-Use-varargs-judiciously)
 * [Item 55: Return optionals judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-55:-Return-optionals-judiciously)
-* [Item 56: Write doc comments for all exposed API elements](https://github.com/krzysztofklimek/effective-java/wiki/Item-56:-Write-doc-comments-for-all-exposed-API-elements)
+
+**General Programming**
+* [Item 57: Minimize the scope of local variables](https://github.com/krzysztofklimek/effective-java/wiki/Item-57:-Minimize-the-scope-of-local-variables)
