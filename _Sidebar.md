@@ -51,4 +51,4 @@
 * [Item 55: Return optionals judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-55:-Return-optionals-judiciously)
 
 **General Programming**
-* [Item 60: Avoid float and double if exact answers are required](https://github.com/krzysztofklimek/effective-java/wiki/Item-60:-Avoid-float-and-double-if-exact-answers-are-required)
+* [Item 61: Prefer primitive types to boxed primitives](https://github.com/krzysztofklimek/effective-java/wiki/Item-61:-Prefer-primitive-types-to-boxed-primitives)
