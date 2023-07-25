@@ -51,4 +51,4 @@
 * [Item 55: Return optionals judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-55:-Return-optionals-judiciously)
 
 **General Programming**
-* [Item 59: Know and use the libraries](https://github.com/krzysztofklimek/effective-java/wiki/Item-59:-Know-and-use-the-libraries)
+* [Item 60: Avoid float and double if exact answers are required](https://github.com/krzysztofklimek/effective-java/wiki/Item-59:-Know-and-use-the-libraries)
