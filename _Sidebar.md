@@ -54,3 +54,5 @@
 * [Item 61: Prefer primitive types to boxed primitives](https://github.com/krzysztofklimek/effective-java/wiki/Item-61:-Prefer-primitive-types-to-boxed-primitives)
 * [Item 63: Beware the performance of string concatenation](https://github.com/krzysztofklimek/effective-java/wiki/Item-63:-Beware-the-performance-of-string-concatenation)
 * [Item 65: Prefer interfaces to reflection](https://github.com/krzysztofklimek/effective-java/wiki/Item-65:-Prefer-interfaces-to-reflection)
+* [Item 66: Use native methods judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-66:-Use-native-methods-judiciously)
+* [Item 67: Optimize judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-67:-Optimize-judiciously)
