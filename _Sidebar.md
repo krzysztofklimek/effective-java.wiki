@@ -52,4 +52,4 @@
 
 **General Programming**
 * [Item 61: Prefer primitive types to boxed primitives](https://github.com/krzysztofklimek/effective-java/wiki/Item-61:-Prefer-primitive-types-to-boxed-primitives)
-* [Item 62: Avoid strings where other types are more appropriate](https://github.com/krzysztofklimek/effective-java/wiki/Item-62:-Avoid-strings-where-other-types-are-more-appropriate)
+* [Item 63: Beware the performance of string concatenation](https://github.com/krzysztofklimek/effective-java/wiki/Item-63:-Beware-the-performance-of-string-concatenation)
