@@ -56,4 +56,6 @@
 * [Item 65: Prefer interfaces to reflection](https://github.com/krzysztofklimek/effective-java/wiki/Item-65:-Prefer-interfaces-to-reflection)
 * [Item 66: Use native methods judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-66:-Use-native-methods-judiciously)
 * [Item 67: Optimize judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-67:-Optimize-judiciously)
-* [Item 68: Adhere to generally accepted naming conventions](https://github.com/krzysztofklimek/effective-java/wiki/Item-68:-Adhere-to-generally-accepted-naming-conventions)
+
+**Exceptions**
+* [Item 69: Use exceptions only for exceptional conditions](https://github.com/krzysztofklimek/effective-java/wiki/Item-69:-Use-exceptions-only-for-exceptional-conditions)
