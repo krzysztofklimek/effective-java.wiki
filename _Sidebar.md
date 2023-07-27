@@ -63,3 +63,6 @@
 * [Item 72: Favor the use of standard exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-72:-Favor-the-use-of-standard-exceptions)
 * [Item 73: Throw exceptions appropriate to the abstraction](https://github.com/krzysztofklimek/effective-java/wiki/Item-73:-Throw-exceptions-appropriate-to-the-abstraction)
 * [Item 76: Strive for failure atomicity](https://github.com/krzysztofklimek/effective-java/wiki/Item-76:-Strive-for-failure-atomicity)
+
+**Concurrency**
+* [Item 78: Synchronize access to shared mutable data](https://github.com/krzysztofklimek/effective-java/wiki/Item-78:-Synchronize-access-to-shared-mutable-data)
