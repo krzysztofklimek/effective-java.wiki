@@ -16,3 +16,11 @@ IndexOutOfBoundsException: Index parameter value is out of range
 ConcurrentModificationException: Concurrent modification of an object has been detected where it is prohibited
 UnsupportedOperationException: Object does not support method
 
+If
+an exception fits your needs, go ahead and use it, but only if the conditions under
+which you would throw it are consistent with the exception’s documentation:
+reuse must be based on documented semantics, not just on name. Also, feel free to
+subclass a standard exception if you want to add more detail (Item 75), but
+remember that exceptions are serializable (Chapter 12). That alone is reason not to
+write your own exception class without good reason.
+
