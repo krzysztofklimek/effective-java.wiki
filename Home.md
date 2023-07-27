@@ -56,3 +56,4 @@ Item 51 says that you should use interfaces rather than classes as parameter typ
 * Item 58: Prefer for‐each loops to traditional for loops
 * Item 59: Know and use the libraries
 * Item 68: Adhere to generally accepted naming conventions
+* Item 69: Use exceptions only for exceptional conditions
