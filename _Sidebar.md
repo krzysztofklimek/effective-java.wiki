@@ -62,4 +62,4 @@
 * [Item 71: Avoid unnecessary use of checked exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-71:-Avoid-unnecessary-use-of-checked-exceptions)
 * [Item 72: Favor the use of standard exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-72:-Favor-the-use-of-standard-exceptions)
 * [Item 73: Throw exceptions appropriate to the abstraction](https://github.com/krzysztofklimek/effective-java/wiki/Item-73:-Throw-exceptions-appropriate-to-the-abstraction)
-* [Item 75: Include failure-capture information in detail messages](https://github.com/krzysztofklimek/effective-java/wiki/Item-75:-Include-failure%E2%80%90capture-information-in-detail-messages)
+* [Item 76: Strive for failure atomicity](https://github.com/krzysztofklimek/effective-java/wiki/Item-76:-Strive-for-failure-atomicity)
