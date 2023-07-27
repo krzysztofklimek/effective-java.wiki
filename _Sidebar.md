@@ -62,3 +62,4 @@
 * [Item 71: Avoid unnecessary use of checked exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-71:-Avoid-unnecessary-use-of-checked-exceptions)
 * [Item 72: Favor the use of standard exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-72:-Favor-the-use-of-standard-exceptions)
 * [Item 73: Throw exceptions appropriate to the abstraction](https://github.com/krzysztofklimek/effective-java/wiki/Item-73:-Throw-exceptions-appropriate-to-the-abstraction)
+* [Item 74: Document all exceptions thrown by each method](https://github.com/krzysztofklimek/effective-java/wiki/Item-74:-Document-all-exceptions-thrown-by-each-method)
