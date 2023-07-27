@@ -58,4 +58,4 @@
 * [Item 67: Optimize judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-67:-Optimize-judiciously)
 
 **Exceptions**
-* [Item 69: Use exceptions only for exceptional conditions](https://github.com/krzysztofklimek/effective-java/wiki/Item-69:-Use-exceptions-only-for-exceptional-conditions)
+* [Item 70: Use checked exceptions for recoverable conditions and runtime exceptions for programming errors](https://github.com/krzysztofklimek/effective-java/wiki/Item-70:-Use-checked-exceptions-for-recoverable-conditions-and-runtime-exceptions-for-programming-errors)
