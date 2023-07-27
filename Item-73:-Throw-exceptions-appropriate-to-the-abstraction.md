@@ -65,7 +65,17 @@ exception chaining let you access the cause programmatically (with getCause ), b
 it integrates the cause’s stack trace into that of the higher-level exception.
 
 
-
+While exception translation is superior to mindless propagation of excep-
+tions from lower layers, it should not be overused. Where possible, the best
+way to deal with exceptions from lower layers is to avoid them, by ensuring that
+lower-level methods succeed. Sometimes you can do this by checking the validity
+of the higher-level method’s parameters before passing them on to lower layers.
+If it is impossible to prevent exceptions from lower layers, the next best thing
+is to have the higher layer silently work around these exceptions, insulating the
+caller of the higher-level method from lower-level problems. Under these
+circumstances, it may be appropriate to log the exception using some appropriate
+logging facility such as java.util.logging . This allows programmers to
+investigate the problem, while insulating client code and the users from it.
 
 
 
