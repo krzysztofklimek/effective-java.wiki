@@ -60,3 +60,4 @@
 **Exceptions**
 * [Item 70: Use checked exceptions for recoverable conditions and runtime exceptions for programming errors](https://github.com/krzysztofklimek/effective-java/wiki/Item-70:-Use-checked-exceptions-for-recoverable-conditions-and-runtime-exceptions-for-programming-errors)
 * [Item 71: Avoid unnecessary use of checked exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-71:-Avoid-unnecessary-use-of-checked-exceptions)
+* [Item 72: Favor the use of standard exceptions](https://github.com/krzysztofklimek/effective-java/wiki/Item-72:-Favor-the-use-of-standard-exceptions)
