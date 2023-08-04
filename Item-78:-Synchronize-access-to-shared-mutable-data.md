@@ -8,52 +8,56 @@ The consequences of failing to synchronize access to shared mutable data can be 
 ```
 // Broken! - How long would you expect this program to run?
 public class StopThread {
-private static boolean stopRequested;
-public static void main(String[] args)
-throws InterruptedException {
-Thread backgroundThread = new Thread(() -> {
-int i = 0;
-while (!stopRequested)
-i++;
-});
-backgroundThread.start();
-TimeUnit.SECONDS.sleep(1);
-stopRequested = true;
+    private static boolean stopRequested;
+
+    public static void main(String[] args) throws InterruptedException {
+        Thread backgroundThread = new Thread(() -> {
+            int i = 0;
+            while (!stopRequested)
+                i++;
+        });
+        backgroundThread.start();
+
+        TimeUnit.SECONDS.sleep(1);
+        stopRequested = true;
 }
 }
 ```
 You might expect this program to run for about a second, after which the main thread sets `stopRequested` to `true`, causing the background thread’s loop to terminate. On my machine, however, the program never terminates: the background thread loops forever! The problem is that in the absence of synchronization, there is no guarantee as to when, if ever, the background thread will see the change in the value of `stopRequested` made by the main thread. In the absence of synchronization, it’s quite acceptable for the virtual machine to transform this code:
 ```
 while (!stopRequested)
-i++;
+    i++;
 ```
 into this code:
 ```
 if (!stopRequested)
-while (true)
-i++;
+    while (true)
+        i++;
 ```
 This optimization is known as hoisting, and it is precisely what the OpenJDK Server VM does. The result is a liveness failure: the program fails to make progress. One way to fix the problem is to synchronize access to the `stopRequested` field. This program terminates in about one second, as expected:
 ```
 // Properly synchronized cooperative thread termination
 public class StopThread {
-private static boolean stopRequested;
-private static synchronized void requestStop() {
-stopRequested = true;
-}
-private static synchronized boolean stopRequested() {
-return stopRequested;
-}
-public static void main(String[] args)
-throws InterruptedException {
-Thread backgroundThread = new Thread(() -> {
-int i = 0;
-while (!stopRequested())
-i++;
-});
-backgroundThread.start();
-TimeUnit.SECONDS.sleep(1);
-requestStop();
-}
+    private static boolean stopRequested;
+
+    private static synchronized void requestStop() {
+        stopRequested = true;
+    }
+
+    private static synchronized boolean stopRequested() {
+        return stopRequested;
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+        Thread backgroundThread = new Thread(() -> {
+            int i = 0;
+            while (!stopRequested())
+                i++;
+        });
+        backgroundThread.start();
+
+        TimeUnit.SECONDS.sleep(1);
+        requestStop();
+    }
 }
 ```
