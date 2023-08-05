@@ -67,3 +67,4 @@
 **Concurrency**
 * [Item 78: Synchronize access to shared mutable data](https://github.com/krzysztofklimek/effective-java/wiki/Item-78:-Synchronize-access-to-shared-mutable-data)
 * [Item 79: Avoid excessive synchronization](https://github.com/krzysztofklimek/effective-java/wiki/Item-79:-Avoid-excessive-synchronization)
+* [Item 80: Prefer executors, tasks, and streams to threads](https://github.com/krzysztofklimek/effective-java/wiki/Item-80:-Prefer-executors,-tasks,-and-streams-to-threads)
