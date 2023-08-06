@@ -23,6 +23,18 @@ techniques discussed in this item are thread-safe.
 **Under most circumstances, normal initialization is preferable to lazy ini-**
 **tialization.**
 
+If you need to use lazy initialization for performance on a static field, use
+the lazy initialization holder class idiom. This idiom exploits the guarantee that a
+class will not be initialized until it is used [JLS, 12.4.1]. Here’s how it looks:
+```
+// Lazy initialization holder class idiom for static fields
+private static class FieldHolder {
+    static final FieldType field = computeFieldValue();
+}
+
+private static FieldType getField() { return FieldHolder.field; }
+```
+
 If you need to use lazy initialization for performance on an instance field,
 use the double-check idiom. This idiom avoids the cost of locking when
 accessing the field after initialization (Item 79). The idea behind the idiom is to
@@ -47,3 +59,26 @@ private FieldType getField() {
 }
 ```
 
+Two variants of the double-check idiom bear noting. Occasionally, you may
+need to lazily initialize an instance field that can tolerate repeated initialization. If
+you find yourself in this situation, you can use a variant of the double-check idiom
+that dispenses with the second check. It is, not surprisingly, known as the single-
+check idiom. Here is how it looks. Note that field is still declared volatile :
+```
+// Single-check idiom - can cause repeated initialization!
+private volatile FieldType field;
+
+private FieldType getField() {
+    FieldType result = field;
+    if (result == null)
+        field = result = computeFieldValue();
+    return result;
+}
+```
+
+In summary, you should initialize most fields normally, not lazily. If you must
+initialize a field lazily in order to achieve your performance goals or to break a
+harmful initialization circularity, then use the appropriate lazy initialization
+technique. For instance fields, it is the double-check idiom; for static fields, the
+lazy initialization holder class idiom. For instance fields that can tolerate repeated
+initialization, you may also consider the single-check idiom.
