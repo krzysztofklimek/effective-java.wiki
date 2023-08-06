@@ -69,3 +69,4 @@
 * [Item 79: Avoid excessive synchronization](https://github.com/krzysztofklimek/effective-java/wiki/Item-79:-Avoid-excessive-synchronization)
 * [Item 81: Prefer concurrency utilities to wait and notify](https://github.com/krzysztofklimek/effective-java/wiki/Item-81:-Prefer-concurrency-utilities-to-wait-and-notify)
 * [Item 82: Document thread safety](https://github.com/krzysztofklimek/effective-java/wiki/Item-82:-Document-thread-safety)
+* [Item 83: Use lazy initialization judiciously](https://github.com/krzysztofklimek/effective-java/wiki/Item-83:-Use-lazy-initialization-judiciously)
