@@ -1,1 +1,49 @@
-asd
+Lazy initialization is the act of delaying the initialization of a field until its value is
+needed. If the value is never needed, the field is never initialized. This technique is
+applicable to both static and instance fields. While lazy initialization is primarily
+an optimization, it can also be used to break harmful circularities in class and
+instance initialization [Bloch05, Puzzle 51].
+
+As is the case for most optimizations, the best advice for lazy initialization is
+“don’t do it unless you need to” (Item 67). Lazy initialization is a double-edged
+sword. It decreases the cost of initializing a class or creating an instance, at the
+expense of increasing the cost of accessing the lazily initialized field. Depending
+on what fraction of these fields eventually require initialization, how expensive it
+is to initialize them, and how often each one is accessed once initialized, lazy
+initialization can (like many “optimizations”) actually harm performance. That said, lazy initialization has its uses. If a field is accessed only on a
+fraction of the instances of a class and it is costly to initialize the field, then lazy
+initialization may be worthwhile. The only way to know for sure is to measure the
+performance of the class with and without lazy initialization.
+
+In the presence of multiple threads, lazy initialization is tricky. If two or more
+threads share a lazily initialized field, it is critical that some form of synchroniza-
+tion be employed, or severe bugs can result (Item 78). All of the initialization
+techniques discussed in this item are thread-safe.
+
+**Under most circumstances, normal initialization is preferable to lazy ini-**
+**tialization.**
+
+If you need to use lazy initialization for performance on an instance field,
+use the double-check idiom. This idiom avoids the cost of locking when
+accessing the field after initialization (Item 79). The idea behind the idiom is to
+check the value of the field twice (hence the name double-check): once without
+locking and then, if the field appears to be uninitialized, a second time with
+locking. Only if the second check indicates that the field is uninitialized does the
+call initialize the field. Because there is no locking once the field is initialized, it is
+critical that the field be declared volatile (Item 78). Here is the idiom:
+```
+// Double-check idiom for lazy initialization of instance fields
+private volatile FieldType field;
+
+private FieldType getField() {
+    FieldType result = field;
+    if (result == null) { // First check (no locking)
+        synchronized(this) {
+            if (field == null) // Second check (with locking)
+                field = result = computeFieldValue();
+        }
+    }
+    return result;
+}
+```
+
