@@ -68,3 +68,4 @@
 * [Item 78: Synchronize access to shared mutable data](https://github.com/krzysztofklimek/effective-java/wiki/Item-78:-Synchronize-access-to-shared-mutable-data)
 * [Item 79: Avoid excessive synchronization](https://github.com/krzysztofklimek/effective-java/wiki/Item-79:-Avoid-excessive-synchronization)
 * [Item 81: Prefer concurrency utilities to wait and notify](https://github.com/krzysztofklimek/effective-java/wiki/Item-81:-Prefer-concurrency-utilities-to-wait-and-notify)
+* [Item 82: Document thread safety](https://github.com/krzysztofklimek/effective-java/wiki/Item-82:-Document-thread-safety)
