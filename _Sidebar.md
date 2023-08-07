@@ -73,3 +73,5 @@
 
 **Serialization**
 * [Item 85: Prefer alternatives to Java serialization](https://github.com/krzysztofklimek/effective-java/wiki/Item-85:-Prefer-alternatives-to-Java-serialization)
+* [Item 86: Implement Serializable with great caution](https://github.com/krzysztofklimek/effective-java/wiki/Item-86:-Implement-Serializable-with-great-caution)
+* [Item 87: Consider using a custom serialized form](https://github.com/krzysztofklimek/effective-java/wiki/Item-87:-Consider-using-a-custom-serialized-form)
