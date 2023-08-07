@@ -65,3 +65,4 @@ While this advice may seem obvious, it is violated often enough that it bears re
 * Item 69: Use exceptions only for exceptional conditions
 * Item 74: Document all exceptions thrown by each method
 * Item 80: Prefer executors, tasks, and streams to threads
+* Item 87: Consider using a custom serialized form
