@@ -76,3 +76,4 @@
 * [Item 86: Implement Serializable with great caution](https://github.com/krzysztofklimek/effective-java/wiki/Item-86:-Implement-Serializable-with-great-caution)
 * [Item 88: Write readObject methods defensively](https://github.com/krzysztofklimek/effective-java/wiki/Item-88:-Write-readObject-methods-defensively)
 * [Item 89: For instance control, prefer enum types to readResolve](https://github.com/krzysztofklimek/effective-java/wiki/Item-89:-For-instance-control,-prefer-enum-types-to-readResolve)
+* [Item 90: Consider serialization proxies instead of serialized instances](https://github.com/krzysztofklimek/effective-java/wiki/Item-90:-Consider-serialization-proxies-instead-of-serialized-instances)
